@@ -1,0 +1,53 @@
+{
+  "name": "supabase-rls-pglite",
+  "version": "0.1.0",
+  "description": "Test Supabase Row Level Security policies against your real migrations, in-process with PGlite. No Docker, no Supabase CLI.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "supabase-rls-pglite": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.1"
+  },
+  "keywords": [
+    "supabase",
+    "rls",
+    "row-level-security",
+    "postgres",
+    "postgresql",
+    "pglite",
+    "testing",
+    "migrations",
+    "policies",
+    "ci"
+  ],
+  "author": "muxammadali20037-cell",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muxammadali20037-cell/supabase-rls-pglite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/muxammadali20037-cell/supabase-rls-pglite/issues"
+  },
+  "homepage": "https://github.com/muxammadali20037-cell/supabase-rls-pglite#readme"
+}
