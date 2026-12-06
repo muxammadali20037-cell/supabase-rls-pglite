@@ -27,3 +27,8 @@ Tests use `node:test` and the fixtures in `test/fixtures`. Every change should c
 4. Add a line to `CHANGELOG.md` under an "Unreleased" heading.
 
 Be kind in issues and reviews.
+
+## Releasing (maintainers)
+
+1. Bump `version` in `package.json` and move "Unreleased" notes in `CHANGELOG.md` under the new version.
+2. Create a GitHub release tagged `vX.Y.Z`. The `Publish to npm` workflow runs the tests and publishes with provenance. It needs an npm automation token saved as the `NPM_TOKEN` repository secret.
